@@ -1,5 +1,5 @@
 // messageInfo.h
 
-#pragma one
+#pragma once
 
 void messageInfo();
